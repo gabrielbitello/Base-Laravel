@@ -1,6 +1,6 @@
 .PHONY: help up up-tools down build restart ps stats logs shell mysql fresh seed setup migrate tinker cache test lint analyse assets dev prod prod-down prod-logs update update-prod
 
-DOCKER_COMPOSE = docker compose -p base-laravel -f docker/docker-compose.yml
+DOCKER_COMPOSE = docker compose -p base-laravel -f docker-compose.yml
 DOCKER_COMPOSE_PROD = docker compose -p base-laravel-prod --project-directory . -f docker/production-compose.yml
 PROD_IMAGE = base-laravel:local
 

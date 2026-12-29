@@ -146,7 +146,7 @@ Deploy invoca compose com `--project-directory .` — corrige a resolução do `
 
 ## 11. Docker
 
-- **Dev** (`docker/docker-compose.yml`): FrankenPHP com o repo montado, MySQL 8.4, phpMyAdmin (profile `tools`)
+- **Dev** (`docker-compose.yml` na raiz do repo): FrankenPHP com o repo montado, MySQL 8.4, phpMyAdmin (profile `tools`)
 - **Produção** (`docker/production-compose.yml` + `Production.Dockerfile`): imagem self-contained, três roles (`serve`/`worker`/`scheduler` via `CONTAINER_ROLE`), healthchecks próprios (worker/scheduler com liveness `kill -0 1` — o healthcheck herdado do FrankenPHP apontava para porta que não existe neles)
 
 ---
